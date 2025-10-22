@@ -1,0 +1,13 @@
+{
+  "name": "zuraw-v8-online-v3-2",
+  "version": "3.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "next dev", "build": "next build", "start": "next start", "lint": "next lint" },
+  "dependencies": { "firebase": "^10.12.4", "next": "14.2.5", "react": "18.2.0", "react-dom": "18.2.0" },
+  "devDependencies": {
+    "@types/node": "^20.11.25", "@types/react": "^18.2.66", "@types/react-dom": "^18.2.22",
+    "autoprefixer": "^10.4.17", "eslint": "^8.57.0", "eslint-config-next": "14.2.5",
+    "postcss": "^8.4.35", "tailwindcss": "^3.4.4", "typescript": "^5.4.2"
+  }
+}
